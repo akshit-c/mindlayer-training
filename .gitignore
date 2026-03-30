@@ -1,0 +1,19 @@
+# OS
+.DS_Store
+
+# Large/generated folders
+venv/
+data/
+datasets/
+eval/
+outputs/
+reports/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Environment files
+.env
+.env.*
+
